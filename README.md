@@ -1,4 +1,4 @@
-# Teen Vogue Parody (Mini Project)
+# [Teen Vogue Parody (Mini Project)](https://mayahawk14.github.io/TeenVogueLatest/)
 This site is a mini project made for my Critical Theory for Media class. The task was to make something related to Medium Theory, which explores how different technologies, in addition to the information they deliver, influence the way we think, interact, and organize ourselves in society.
 
 I wanted to make something that plays with satire and the irony of social/pop-cultural influence in our current world. In class, we were talking about the roundabout way we are influenced by figures in our media, but the only reason they are considered influential figures is because we give them that attention and influence that then cycles back. According to the Riesman and Hoggart section of the textbook chapter on Modernity/Medium Theory, the other-direction character follows this idea similarly: "patterns of discipline and family values are displaced as individuals become directed towards 'others' of their own age and background as well as the influences of media and popular culture".
